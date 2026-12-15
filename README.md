@@ -42,8 +42,8 @@ L'app funziona interamente in locale: nessun account, nessun server e nessun dat
 
 ## Funzionalità
 
-| | Funzionalità |
-|---|---|
+| Funzionalità |
+|---|
 | Scelta del sesso, per selezionare le mappe anatomiche corrette |
 | Scelta della regione: fronte, guancia, torace, addome, braccio, gamba, schiena |
 | Vista frontale o posteriore per braccio e gamba |
